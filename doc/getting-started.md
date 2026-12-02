@@ -5,13 +5,13 @@
 deps.edn:
 
 ```clojure
-net.clojars.savya/jose-clj {:mvn/version "0.9.2"}
+net.clojars.savya/jose-clj {:mvn/version "0.9.3"}
 ```
 
 Leiningen:
 
 ```clojure
-[net.clojars.savya/jose-clj "0.9.2"]
+[net.clojars.savya/jose-clj "0.9.3"]
 ```
 
 jose-clj requires JDK 11 or newer.

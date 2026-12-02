@@ -55,13 +55,13 @@ the key directly or provide a custom key selector.
 deps.edn:
 
 ```clojure
-net.clojars.savya/jose-clj {:mvn/version "0.9.2"}
+net.clojars.savya/jose-clj {:mvn/version "0.9.3"}
 ```
 
 Leiningen:
 
 ```clojure
-[net.clojars.savya/jose-clj "0.9.2"]
+[net.clojars.savya/jose-clj "0.9.3"]
 ```
 
 Tracks `com.nimbusds/nimbus-jose-jwt` 10.10. jose-clj is a thin wrapper, so you
